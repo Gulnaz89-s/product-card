@@ -34,7 +34,7 @@ body {
 
 
 
-.card-title {
+.card__title {
     font-size: 20px;
     font-weight: 700;
     line-height: 27px;
@@ -43,7 +43,7 @@ body {
 }
 
 
-.tag {
+.card__tag {
     font-size: 12px;
     line-height: 24px;
     color: #a5a3b9;
@@ -51,28 +51,32 @@ body {
     text-transform: uppercase;
 }
 
-.product-card {
+.product-list__product-card {
     background-color: #F7F7FA;
     width: 340px;
     padding: 25px;
 }
 
-.price,
-.sum {
-    font-size: 20px;
-    line-height: 24px;
+.price__text {
+    font-size: 24px;
+    display: inline-block;
     color: #515076;
-    
-}
+    }
 
-.price-container {
+.card__price {
+        font-size: 20px;
+        line-height: 24px;
+        color: #515076;
+    }
+
+.card__price-container {
     display: flex;
     justify-content: space-between;
      margin-top: 25px;
 }
 
 
-.main-text {
+.card__main-text {
     font-size: 13px;
     font-weight: 400;
     font-style: regular;
@@ -85,7 +89,7 @@ body {
 
 
 
-.compound, .compound-list {
+.card__compound, .card__compound-list {
     color: #515076;
    
 }
